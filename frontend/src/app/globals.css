@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================================
+   Base
+========================================================= */
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* seleção */
+::selection {
+  background: color-mix(in srgb, var(--brand) 35%, transparent);
+}
+
+/* foco consistente */
+:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 35%, transparent);
+  border-radius: 10px;
+}
+
+/* =========================================================
+   App Background (premium)
+========================================================= */
+
+.kr-app {
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 500px at 20% -10%, rgba(76,111,255,.14), transparent 60%),
+    radial-gradient(900px 500px at 90% 10%, rgba(130,110,255,.10), transparent 55%),
+    radial-gradient(900px 650px at 50% 115%, rgba(6,182,212,.07), transparent 60%),
+    var(--bg);
+}
+
+/* “noise” leve (sem imagem) */
+.kr-app::before{
+  content:"";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: .06;
+  mix-blend-mode: overlay;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(255,255,255,.06) 0px, rgba(255,255,255,.06) 1px, transparent 1px, transparent 3px);
+}
+
+/* Admin / Modal breathing room */
+.krField__label {
+  margin-bottom: 10px !important;
+}
+
+/* =========================================================
+   Tokens
+========================================================= */
+
+/* DARK — Navy premium */
+:root {
+  --bg: #070b16;
+  --panel: rgba(13, 19, 38, 0.94);
+  --panel2: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.08);
+
+  --text: rgba(255, 255, 255, 0.94);
+  --muted: rgba(255, 255, 255, 0.55);
+
+  --brand: #4c6fff;
+  --brand-soft: rgba(76, 111, 255, 0.18);
+
+  --shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* LIGHT — White paper */
+[data-theme="light"] {
+  --bg: #f6f7fb;
+  --panel: rgba(255,255,255,.92);
+  --panel2: rgba(15, 25, 55, 0.04);
+  --border: rgba(15, 25, 55, 0.10);
+
+  --text: rgba(15, 25, 55, 0.92);
+  --muted: rgba(15, 25, 55, 0.55);
+
+  --brand: #265cff;
+  --brand-soft: rgba(38, 92, 255, 0.14);
+
+  --shadow: 0 18px 50px rgba(10, 20, 40, 0.12);
+}
+
+/* no light, o “noise” é mais discreto */
+[data-theme="light"] .kr-app::before{
+  opacity: .03;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(0,0,0,.05) 0px, rgba(0,0,0,.05) 1px, transparent 1px, transparent 4px);
+}
+
+/* =========================================================
+   Animations (shared UI layer)
+========================================================= */
+@keyframes krModalIn {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes krSheetIn {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

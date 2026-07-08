@@ -1,0 +1,136 @@
+/* =========================================================
+   CALENDAR COUNTERS
+   Full-width card grid above the calendar
+========================================================= */
+
+.krCalCounters {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+/* When 4th card (Próxima) is present → 4 columns */
+.krCalCounters:has(.krCalCounters__card--next) {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* Card base */
+.krCalCounters__card {
+  border: 1px solid var(--border);
+  background: var(--panel2);
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.krCalCounters__card:hover {
+  border-color: color-mix(in srgb, var(--brand) 25%, var(--border));
+  transform: translateY(-1px);
+}
+
+/* Accent card (total) */
+.krCalCounters__card--accent {
+  border-color: color-mix(in srgb, var(--brand) 35%, var(--border));
+  background: color-mix(in srgb, var(--brand-soft) 25%, var(--panel2));
+}
+
+/* Next appointment card */
+.krCalCounters__card--next {
+  border-color: color-mix(in srgb, var(--brand) 30%, var(--border));
+  background: color-mix(in srgb, var(--brand-soft) 15%, var(--panel2));
+}
+
+/* Value (the number) */
+.krCalCounters__val {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  color: var(--text);
+  line-height: 1;
+}
+
+.krCalCounters__card--accent .krCalCounters__val {
+  color: var(--brand);
+}
+
+/* Label */
+.krCalCounters__label {
+  font-size: 11px;
+  font-weight: 750;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.15px;
+  line-height: 1;
+}
+
+/* Next card specifics */
+.krCalCounters__nextTime {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: -0.4px;
+  color: var(--brand);
+  line-height: 1;
+}
+
+.krCalCounters__nextDetail {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text);
+  opacity: 0.8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+/* =========================================================
+   Responsive
+========================================================= */
+
+@media (max-width: 768px) {
+  .krCalCounters {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Next card spans full row on tablet */
+  .krCalCounters:has(.krCalCounters__card--next) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .krCalCounters__card--next {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px 16px;
+  }
+
+  .krCalCounters__card--next .krCalCounters__nextTime {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .krCalCounters {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+
+  .krCalCounters__card {
+    padding: 10px 8px;
+    border-radius: 12px;
+  }
+
+  .krCalCounters__val {
+    font-size: 20px;
+  }
+
+  .krCalCounters__label {
+    font-size: 10px;
+  }
+}

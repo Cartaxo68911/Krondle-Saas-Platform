@@ -1,0 +1,1073 @@
+.krCancellationPremiumPage {
+  min-height: 100%;
+  background: transparent;
+  color: #0f172a;
+  padding: 0;
+}
+
+.krCancellationPremiumPage__container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  gap: 20px;
+  align-content: start;
+}
+
+.krCancellationPremiumPage__topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.krCancellationPremiumPage__eyebrow {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.krCancellationPremiumPage__title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #0f172a;
+}
+
+.krCancellationPremiumPage__subtitle {
+  margin-top: 10px;
+  max-width: 760px;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+/* HERO */
+
+.krCancellationPremiumHero {
+  border-radius: 28px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) 1fr;
+  gap: 20px;
+  align-items: stretch;
+  border: 1px solid rgba(239, 68, 68, 0.18);
+  background: linear-gradient(135deg, #fff7f7 0%, #ffffff 72%);
+  box-shadow: 0 20px 50px rgba(239, 68, 68, 0.06);
+}
+
+.krCancellationPremiumHero__left {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+
+.krCancellationPremiumHero__badge {
+  display: inline-flex;
+  width: fit-content;
+  border-radius: 999px;
+  padding: 8px 12px;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.krCancellationPremiumHero__value {
+  font-size: 72px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  color: #0f172a;
+}
+
+.krCancellationPremiumHero__helper {
+  margin: 0;
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.45;
+}
+
+.krCancellationPremiumHero__delta {
+  margin: 0;
+  font-size: 15px;
+  color: #475569;
+}
+
+.krCancellationPremiumHero__deltaValue {
+  color: #334155;
+}
+
+.krCancellationPremiumHero__deltaValue--positive {
+  color: #16a34a;
+}
+
+.krCancellationPremiumHero__deltaValue--negative {
+  color: #dc2626;
+}
+
+.krCancellationPremiumHero__right {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+
+.krCancellationPremiumHero__title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+.krCancellationPremiumHero__drivers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.krCancellationPremiumHero__driver {
+  min-width: 0;
+  border-radius: 18px;
+  border: 1px solid #dbe4ee;
+  background: #ffffff;
+  padding: 14px 16px;
+  box-shadow: 0 12px 26px rgba(148, 163, 184, 0.08);
+}
+
+.krCancellationPremiumHero__driverLabel {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.krCancellationPremiumHero__driverValue {
+  display: block;
+  margin-top: 8px;
+  font-size: 28px;
+  line-height: 1.05;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+/* MINI GRID */
+
+.krCancellationPremium {
+  display: grid;
+  gap: 20px;
+}
+
+.krCancellationPremiumMiniGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.krCancellationPremiumMiniCard {
+  min-width: 0;
+  min-height: 132px;
+  padding: 18px;
+  border-radius: 22px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.045);
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.krCancellationPremiumMiniCard.isNeutral {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(248, 250, 252, 0.96) 100%
+  );
+}
+
+.krCancellationPremiumMiniCard.isPositive {
+  background: linear-gradient(
+    180deg,
+    rgba(240, 253, 244, 0.98) 0%,
+    rgba(227, 245, 234, 0.96) 100%
+  );
+}
+
+.krCancellationPremiumMiniCard.isNegative {
+  background: linear-gradient(
+    180deg,
+    rgba(254, 242, 242, 0.98) 0%,
+    rgba(253, 232, 232, 0.96) 100%
+  );
+}
+
+.krCancellationPremiumMiniCard__content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: center;
+}
+
+.krCancellationPremiumMiniCard__eyebrow {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.krCancellationPremiumMiniCard__value {
+  display: block;
+  font-size: 28px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: #020617;
+}
+
+.krCancellationPremiumMiniCard__meta {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #475569;
+}
+
+.krCancellationPremiumMiniCard__visual {
+  flex-shrink: 0;
+  min-width: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.krCancellationPremiumSparkline {
+  width: 110px;
+  height: 42px;
+  display: block;
+}
+
+.krCancellationPremiumSparkline__line {
+  fill: none;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.krCancellationPremiumSparkline.isNeutral .krCancellationPremiumSparkline__line {
+  stroke: #64748b;
+}
+
+.krCancellationPremiumSparkline.isPositive .krCancellationPremiumSparkline__line {
+  stroke: #16a34a;
+}
+
+.krCancellationPremiumSparkline.isNegative .krCancellationPremiumSparkline__line {
+  stroke: #dc2626;
+}
+
+/* FEATURE GRID */
+
+.krCancellationPremiumFeatureGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(340px, 0.8fr);
+  grid-template-areas:
+    "trend loss"
+    "insight insight";
+  grid-auto-rows: auto;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.krCancellationPremiumCard {
+  min-width: 0;
+  min-height: 0;
+  border-radius: 24px;
+  border: 1px solid #dbe4ee;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 20px;
+  box-shadow: 0 16px 36px rgba(148, 163, 184, 0.12);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.krCancellationPremiumCard--trend {
+  grid-area: trend;
+  min-height: 500px;
+  height: auto;
+}
+
+.krCancellationPremiumCard--loss {
+  grid-area: loss;
+  min-height: 300px;
+  height: auto;
+}
+
+.krCancellationPremiumCard--insight {
+  grid-area: insight;
+  min-height: 0;
+  height: auto;
+}
+
+.krCancellationPremiumCard__body--loss {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-between;
+}
+
+.krCancellationPremiumCard__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.krCancellationPremiumCard__eyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.krCancellationPremiumCard__title {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.15;
+  font-weight: 900;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+
+.krCancellationPremiumLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 8px;
+  align-items: center;
+}
+
+.krCancellationPremiumLegend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #475569;
+}
+
+.krCancellationPremiumLegend__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+}
+
+.krCancellationPremiumLegend__dot.isCancelled {
+  background: #dc2626;
+}
+
+.krCancellationPremiumLegend__dot.isNoShow {
+  background: #475569;
+}
+
+/* TREND */
+
+.krCancellationPremiumTrend {
+  margin-top: 18px;
+  display: grid;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.krCancellationPremiumTrendLayout {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.krCancellationPremiumTrendLayout__yAxis {
+  position: relative;
+  height: 400px;
+}
+
+.krCancellationPremiumCard--trendHeight {
+  height: 480px; /* ajusta aqui conforme quiseres */
+}
+
+.krCancellationPremiumTrendLayout__yAxis span {
+  position: absolute;
+  left: 0;
+  transform: translateY(-50%);
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.krCancellationPremiumTrendLayout__main {
+  min-width: 0;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.krCancellationPremiumTrendPlotArea {
+  position: relative;
+  height: 420px;
+  border-radius: 24px;
+  border: 1px solid #dbe4ee;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.96),
+    rgba(248, 250, 252, 0.98)
+  );
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 0;
+}
+
+.krCancellationPremiumCard--loss {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.krCancellationPremiumTrend__chart {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.krCancellationPremiumTrend__gridLine {
+  stroke: #d7dee8;
+  stroke-width: 1;
+  stroke-dasharray: 5 5;
+}
+
+.krCancellationPremiumTrend__line {
+  fill: none;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.krCancellationPremiumTrend__line.isCancelled {
+  stroke: #dc2626;
+}
+
+.krCancellationPremiumTrend__line.isNoShow {
+  stroke: #475569;
+}
+
+.krCancellationPremiumTrend__point {
+  stroke-width: 3;
+  vector-effect: non-scaling-stroke;
+  filter: drop-shadow(0 0 8px rgba(15, 23, 42, 0.08));
+}
+
+.krCancellationPremiumTrend__point.isCancelled {
+  fill: #ffffff;
+  stroke: #dc2626;
+}
+
+.krCancellationPremiumTrend__point.isNoShow {
+  fill: #ffffff;
+  stroke: #475569;
+}
+
+.krCancellationPremiumTrend__labels {
+  display: grid;
+  gap: 0;
+  width: 100%;
+  margin-top: 12px;
+  padding-bottom: 2px;
+}
+
+.krCancellationPremiumTrend__labels span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* DONUT */
+
+.krCancellationPremiumDonut {
+  position: relative;
+  width: 250;
+  aspect-ratio: 1 / 1;
+  margin: 12px auto;
+  flex-shrink: 0;
+}
+
+.krCancellationPremiumDonut__svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  transform: rotate(-90deg);
+}
+
+.krCancellationPremiumSplit {
+  margin-top: auto;
+}
+
+.krCancellationPremiumDonut__track,
+.krCancellationPremiumDonut__cancelled,
+.krCancellationPremiumDonut__noShow {
+  fill: none;
+  stroke-width: 10;
+}
+
+.krCancellationPremiumDonut__track {
+  stroke: rgba(148, 163, 184, 0.18);
+}
+
+.krCancellationPremiumDonut__cancelled {
+  stroke: #dc2626;
+  stroke-linecap: round;
+}
+
+.krCancellationPremiumDonut__noShow {
+  stroke: #475569;
+  stroke-linecap: round;
+}
+
+.krCancellationPremiumDonut__value {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.krCancellationPremiumDonut__value strong {
+  display: block;
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.krCancellationPremiumDonut__value span {
+  display: block;
+  font-size: 11px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #64748b;
+}
+
+/* SPLIT */
+
+.krCancellationPremiumSplit {
+  display: grid;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.krCancellationPremiumSplit__item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.04);
+  border: 1px solid rgba(15, 23, 42, 0.05);
+}
+
+.krCancellationPremiumSplit__label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.krCancellationPremiumSplit__value {
+  font-size: 20px;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+/* INSIGHT */
+
+.krCancellationPremiumInsightBody {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  flex: 1;
+}
+
+.krCancellationPremiumInsightText {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #334155;
+  word-break: break-word;
+}
+
+.krCancellationPremiumInsightMeta {
+  display: grid;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.krCancellationPremiumInsightMeta__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.04);
+}
+
+.krCancellationPremiumInsightMeta__item span {
+  font-size: 13px;
+  color: #475569;
+}
+
+.krCancellationPremiumInsightMeta__item strong {
+  font-size: 14px;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+/* DETAIL */
+
+.krCancellationPremiumDetailGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+  margin-top: 4px;
+}
+
+.krCancellationPremiumDetailCard {
+  border-radius: 22px;
+  border: 1px solid #dbe4ee;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 16px 36px rgba(148, 163, 184, 0.12);
+  padding: 20px;
+  min-width: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.krCancellationPremiumDetailCard__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.krCancellationPremiumDetailCard__eyebrow {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.krCancellationPremiumDetailCard__value {
+  font-size: 32px;
+  line-height: 1;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.krCancellationPremiumStatsList {
+  display: grid;
+  gap: 10px;
+}
+
+.krCancellationPremiumStatsItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.04);
+}
+
+.krCancellationPremiumStatsItem span {
+  font-size: 13px;
+  color: #475569;
+}
+
+.krCancellationPremiumStatsItem strong {
+  font-size: 14px;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+/* PATTERNS */
+
+.krCancellationPremiumPatternsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.krCancellationPremiumPatternCard {
+  border-radius: 22px;
+  border: 1px solid #dbe4ee;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 16px 36px rgba(148, 163, 184, 0.12);
+  padding: 20px;
+  min-width: 0;
+}
+
+.krCancellationPremiumPatternBlock + .krCancellationPremiumPatternBlock {
+  margin-top: 22px;
+}
+
+.krCancellationPremiumPatternBlock__title {
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 850;
+  color: #0f172a;
+}
+
+.krCancellationPremiumBarList {
+  display: grid;
+  gap: 12px;
+}
+
+.krCancellationPremiumBarItem {
+  display: grid;
+  gap: 8px;
+}
+
+.krCancellationPremiumBarItem__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.krCancellationPremiumBarItem__label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.krCancellationPremiumBarItem__value {
+  font-size: 13px;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.krCancellationPremiumBarItem__track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.16);
+  overflow: hidden;
+}
+
+.krCancellationPremiumBarItem__fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #334155 0%, #475569 55%, #94a3b8 100%);
+  box-shadow: 0 4px 12px rgba(51, 65, 85, 0.14);
+}
+
+.krCancellationPremiumEmptyState {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+/* STATE */
+
+.krCancellationPremiumStateCard {
+  border-radius: 28px;
+  border: 1px solid #dbe4ee;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 24px;
+  box-shadow: 0 14px 34px rgba(148, 163, 184, 0.12);
+}
+
+.krCancellationPremiumStateCard--error {
+  border-color: rgba(239, 68, 68, 0.25);
+}
+
+.krCancellationPremiumStateTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.krCancellationPremiumStateText {
+  margin-top: 10px;
+  color: #64748b;
+}
+
+.krCancellationPremiumStateText--error {
+  color: #dc2626;
+}
+
+/* DARK MODE */
+
+[data-theme="dark"] .krCancellationPremiumPage {
+  background: transparent;
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .krCancellationPremiumPage__title,
+[data-theme="dark"] .krCancellationPremiumHero__value,
+[data-theme="dark"] .krCancellationPremiumHero__title,
+[data-theme="dark"] .krCancellationPremiumHero__driverValue,
+[data-theme="dark"] .krCancellationPremiumMiniCard__value,
+[data-theme="dark"] .krCancellationPremiumCard__title,
+[data-theme="dark"] .krCancellationPremiumDonut__value strong,
+[data-theme="dark"] .krCancellationPremiumSplit__value,
+[data-theme="dark"] .krCancellationPremiumInsightMeta__item strong,
+[data-theme="dark"] .krCancellationPremiumDetailCard__value,
+[data-theme="dark"] .krCancellationPremiumStatsItem strong,
+[data-theme="dark"] .krCancellationPremiumPatternBlock__title,
+[data-theme="dark"] .krCancellationPremiumBarItem__label,
+[data-theme="dark"] .krCancellationPremiumBarItem__value,
+[data-theme="dark"] .krCancellationPremiumStateTitle {
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .krCancellationPremiumPage__eyebrow,
+[data-theme="dark"] .krCancellationPremiumPage__subtitle,
+[data-theme="dark"] .krCancellationPremiumHero__helper,
+[data-theme="dark"] .krCancellationPremiumHero__delta,
+[data-theme="dark"] .krCancellationPremiumHero__driverLabel,
+[data-theme="dark"] .krCancellationPremiumMiniCard__eyebrow,
+[data-theme="dark"] .krCancellationPremiumMiniCard__meta,
+[data-theme="dark"] .krCancellationPremiumCard__eyebrow,
+[data-theme="dark"] .krCancellationPremiumLegend__item,
+[data-theme="dark"] .krCancellationPremiumTrendLayout__yAxis span,
+[data-theme="dark"] .krCancellationPremiumTrend__labels span,
+[data-theme="dark"] .krCancellationPremiumSplit__label,
+[data-theme="dark"] .krCancellationPremiumInsightText,
+[data-theme="dark"] .krCancellationPremiumInsightMeta__item span,
+[data-theme="dark"] .krCancellationPremiumDetailCard__eyebrow,
+[data-theme="dark"] .krCancellationPremiumStatsItem span,
+[data-theme="dark"] .krCancellationPremiumDonut__value span,
+[data-theme="dark"] .krCancellationPremiumEmptyState,
+[data-theme="dark"] .krCancellationPremiumStateText {
+  color: rgba(226, 232, 240, 0.72);
+}
+
+[data-theme="dark"] .krCancellationPremiumHero,
+[data-theme="dark"] .krCancellationPremiumMiniCard,
+[data-theme="dark"] .krCancellationPremiumCard,
+[data-theme="dark"] .krCancellationPremiumDetailCard,
+[data-theme="dark"] .krCancellationPremiumPatternCard,
+[data-theme="dark"] .krCancellationPremiumStateCard,
+[data-theme="dark"] .krCancellationPremiumHero__driver,
+[data-theme="dark"] .krCancellationPremiumTrendPlotArea {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(
+    180deg,
+    rgba(9, 14, 28, 0.96) 0%,
+    rgba(12, 18, 34, 0.94) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.03),
+    0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+[data-theme="dark"] .krCancellationPremiumHero__badge {
+  background: rgba(248, 113, 113, 0.12);
+  color: #fca5a5;
+}
+
+[data-theme="dark"] .krCancellationPremiumMiniCard.isPositive {
+  background: linear-gradient(
+    180deg,
+    rgba(9, 28, 22, 0.98) 0%,
+    rgba(12, 34, 26, 0.96) 100%
+  );
+}
+
+[data-theme="dark"] .krCancellationPremiumMiniCard.isNegative {
+  background: linear-gradient(
+    180deg,
+    rgba(34, 14, 18, 0.98) 0%,
+    rgba(40, 16, 20, 0.96) 100%
+  );
+}
+
+[data-theme="dark"] .krCancellationPremiumSplit__item,
+[data-theme="dark"] .krCancellationPremiumInsightMeta__item,
+[data-theme="dark"] .krCancellationPremiumStatsItem {
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+[data-theme="dark"] .krCancellationPremiumSparkline.isNeutral .krCancellationPremiumSparkline__line {
+  stroke: rgba(203, 213, 225, 0.95);
+}
+
+[data-theme="dark"] .krCancellationPremiumSparkline.isPositive .krCancellationPremiumSparkline__line {
+  stroke: #4ade80;
+}
+
+[data-theme="dark"] .krCancellationPremiumSparkline.isNegative .krCancellationPremiumSparkline__line {
+  stroke: #f87171;
+}
+
+[data-theme="dark"] .krCancellationPremiumTrend__gridLine {
+  stroke: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] .krCancellationPremiumTrend__line.isCancelled {
+  stroke: #f87171;
+}
+
+[data-theme="dark"] .krCancellationPremiumTrend__line.isNoShow {
+  stroke: rgba(203, 213, 225, 0.92);
+}
+
+[data-theme="dark"] .krCancellationPremiumTrend__point.isCancelled {
+  fill: #0f172a;
+  stroke: #f87171;
+}
+
+[data-theme="dark"] .krCancellationPremiumTrend__point.isNoShow {
+  fill: #0f172a;
+  stroke: rgba(203, 213, 225, 0.92);
+}
+
+[data-theme="dark"] .krCancellationPremiumDonut__track {
+  stroke: rgba(255, 255, 255, 0.09);
+}
+
+[data-theme="dark"] .krCancellationPremiumDonut__cancelled {
+  stroke: #f87171;
+}
+
+[data-theme="dark"] .krCancellationPremiumDonut__noShow {
+  stroke: rgba(203, 213, 225, 0.9);
+}
+
+[data-theme="dark"] .krCancellationPremiumBarItem__track {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .krCancellationPremiumBarItem__fill {
+  background: linear-gradient(
+    90deg,
+    rgba(203, 213, 225, 0.95) 0%,
+    rgba(148, 163, 184, 0.9) 100%
+  );
+}
+
+[data-theme="dark"] .krCancellationPremiumStateCard--error {
+  border-color: rgba(248, 113, 113, 0.18);
+}
+
+[data-theme="dark"] .krCancellationPremiumStateText--error {
+  color: #f87171;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1440px) {
+  .krCancellationPremiumFeatureGrid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "trend"
+      "loss"
+      "insight";
+  }
+
+    .krCancellationPremiumCard--trend,
+    .krCancellationPremiumCard--loss,
+    .krCancellationPremiumCard--insight {
+        min-width: 0;
+        align-self: stretch;
+    }
+}
+
+@media (max-width: 1280px) {
+  .krCancellationPremiumMiniGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .krCancellationPremiumHero {
+    grid-template-columns: 1fr;
+  }
+
+  .krCancellationPremiumHero__drivers {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .krCancellationPremiumDetailGrid,
+  .krCancellationPremiumPatternsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .krCancellationPremiumHero__drivers {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .krCancellationPremiumMiniGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .krCancellationPremiumPage__title {
+    font-size: 28px;
+  }
+
+  .krCancellationPremiumHero__value {
+    font-size: 54px;
+  }
+
+  .krCancellationPremiumTrendLayout {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .krCancellationPremiumTrendLayout__yAxis,
+  .krCancellationPremiumTrendPlotArea,
+  .krCancellationPremiumTrend__chart {
+    height: 240px;
+  }
+
+  .krCancellationPremiumTrendLayout__yAxis span,
+  .krCancellationPremiumTrend__labels span {
+    font-size: 11px;
+  }
+}

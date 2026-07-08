@@ -1,0 +1,1566 @@
+.krProfitabilityPage {
+  min-height: 100%;
+  background: transparent;
+  color: #0f172a;
+  padding: 0;
+}
+
+.krProfitabilityPage--error {
+  background: transparent;
+}
+
+.krProfitabilityPage__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  gap: 24px;
+}
+
+.krProfitabilityPage__topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.krProfitabilityPage__title {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__subtitle {
+  margin-top: 8px;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.krProfitabilityPage__topbarActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.krProfitabilityPage__periodButton {
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(148, 163, 184, 0.12);
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.krProfitabilityPage__periodButton:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+
+.krProfitabilityPage__periodButton--active {
+  border-color: #60a5fa;
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.krProfitabilityPage__actionButton {
+  border-radius: 16px;
+  border: 1px solid #86efac;
+  background: #dcfce7;
+  color: #166534;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(34, 197, 94, 0.12);
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.krProfitabilityPage__actionButton:hover {
+  background: #bbf7d0;
+}
+
+.krProfitabilityPage__hero {
+  border-radius: 28px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) 1fr;
+  gap: 24px;
+}
+
+.krProfitabilityPage__hero--healthy {
+  border: 1px solid rgba(34, 197, 94, 0.28);
+  background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 70%);
+  box-shadow: 0 20px 50px rgba(34, 197, 94, 0.08);
+}
+
+.krProfitabilityPage__hero--warning {
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  background: linear-gradient(135deg, #fffbeb 0%, #ffffff 70%);
+  box-shadow: 0 20px 50px rgba(245, 158, 11, 0.08);
+}
+
+.krProfitabilityPage__hero--critical {
+  border: 1px solid rgba(239, 68, 68, 0.28);
+  background: linear-gradient(135deg, #fef2f2 0%, #ffffff 70%);
+  box-shadow: 0 20px 50px rgba(239, 68, 68, 0.08);
+}
+
+.krProfitabilityPage__heroLeft {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+
+.krProfitabilityPage__heroBadge {
+  display: inline-flex;
+  width: fit-content;
+  border-radius: 999px;
+  padding: 8px 12px;
+  background: #e2e8f0;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.krProfitabilityPage__heroScore {
+  font-size: 72px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__heroDelta {
+  font-size: 16px;
+  color: #475569;
+}
+
+.krProfitabilityPage__heroDeltaValue--positive {
+  color: #16a34a;
+}
+
+.krProfitabilityPage__heroDeltaValue--negative {
+  color: #dc2626;
+}
+
+.krProfitabilityPage__heroRight {
+  display: grid;
+  gap: 18px;
+  align-content: start;
+}
+
+.krProfitabilityPage__sectionTitle {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__sectionTitle--small {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: normal;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__driversGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.krProfitabilityPage__driverCard {
+  border-radius: 20px;
+  border: 1px solid #dbe4ee;
+  background: #ffffff;
+  padding: 16px;
+  box-shadow: 0 12px 26px rgba(148, 163, 184, 0.1);
+}
+
+.krProfitabilityPage__driverTone {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.krProfitabilityPage__driverTone--positive {
+  color: #16a34a;
+}
+
+.krProfitabilityPage__driverTone--negative {
+  color: #dc2626;
+}
+
+.krProfitabilityPage__driverTone--neutral {
+  color: #64748b;
+}
+
+.krProfitabilityPage__driverLabel {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.krProfitabilityPage__card {
+  border-radius: 24px;
+  border: 1px solid #dbe4ee;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 24px;
+  box-shadow: 0 16px 36px rgba(148, 163, 184, 0.12);
+}
+
+.krProfitabilityPage__card2 {
+  border-radius: 24px;
+  border: 1px solid #dbe4ee;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 12px;
+  box-shadow: 0 16px 36px rgba(148, 163, 184, 0.12);
+}
+
+.krProfitabilityPage__card--compact {
+  padding: 22px;
+}
+
+.krProfitabilityPage__cardLabel {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.krProfitabilityPage__cardValue {
+  margin-top: 14px;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__cardHelper {
+  margin-top: 10px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.krProfitabilityPage__splitGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.krProfitabilityPage__splitGrid > .krProfitabilityPage__card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.krProfitabilityPage__twoColGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.krProfitabilityPage__subGrid {
+  margin-top: 20px;
+  display: grid;
+  gap: 14px;
+}
+
+.krProfitabilityPage__subGrid--twoCols {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.krProfitabilityPage__subGrid--singleCol {
+  grid-template-columns: 1fr;
+}
+
+.krProfitabilityPage__subCard {
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  padding: 16px;
+  min-height: 112px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 8px 22px rgba(148, 163, 184, 0.08);
+}
+
+.krProfitabilityPage__subCardRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+.krProfitabilityPage__subLabel {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.krProfitabilityPage__subValue {
+  margin-top: 8px;
+  font-size: 24px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__subValue--small {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.krProfitabilityPage__subHelper {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.krProfitabilityPage__subHelperStrong--positive {
+  color: #16a34a;
+}
+
+.krProfitabilityPage__subHelperStrong--negative {
+  color: #dc2626;
+}
+
+.krProfitabilityPage__lossCard--cancelled {
+  border: 1px solid rgba(239, 68, 68, 0.22);
+  background: #fef2f2;
+}
+
+.krProfitabilityPage__lossCard--noShow {
+  border: 1px solid rgba(245, 158, 11, 0.24);
+  background: #fffbeb;
+}
+
+.krProfitabilityPage__lossLabel--cancelled {
+  color: #dc2626;
+}
+
+.krProfitabilityPage__lossLabel--noShow {
+  color: #d97706;
+}
+
+.krProfitabilityPage__lossHelper--cancelled {
+  color: #b91c1c;
+}
+
+.krProfitabilityPage__lossHelper--noShow {
+  color: #a16207;
+}
+
+.krProfitabilityPage__resultBox {
+  margin-top: 18px;
+  border-radius: 22px;
+  padding: 20px;
+}
+
+.krProfitabilityPage__resultBox--positive {
+  border: 1px solid rgba(34, 197, 94, 0.24);
+  background: #f0fdf4;
+}
+
+.krProfitabilityPage__resultBox--negative {
+  border: 1px solid rgba(239, 68, 68, 0.24);
+  background: #fef2f2;
+}
+
+.krProfitabilityPage__resultValue {
+  margin-top: 10px;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.krProfitabilityPage__resultValue--positive {
+  color: #16a34a;
+}
+
+.krProfitabilityPage__resultValue--negative {
+  color: #dc2626;
+}
+
+.krProfitabilityPage__list {
+  margin-top: 18px;
+  display: grid;
+  gap: 12px;
+}
+
+.krProfitabilityPage__listItem {
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  padding: 16px;
+  box-shadow: 0 8px 20px rgba(148, 163, 184, 0.08);
+}
+
+.krProfitabilityPage__listItemGrid {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 14px;
+  align-items: center;
+}
+
+.krProfitabilityPage__rankBadge {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.krProfitabilityPage__listTitle {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__listMeta {
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.krProfitabilityPage__listValue {
+  text-align: right;
+}
+
+.krProfitabilityPage__listValueAmount {
+  font-weight: 800;
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__listValueMeta {
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.krProfitabilityPage__movementItem {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 14px;
+  align-items: center;
+}
+
+.krProfitabilityPage__movementActions {
+  display: grid;
+  justify-items: end;
+  gap: 8px;
+}
+
+.krProfitabilityPage__movementAmount {
+  text-align: right;
+  font-weight: 800;
+}
+
+.krProfitabilityPage__movementAmount--income {
+  color: #16a34a;
+}
+
+.krProfitabilityPage__movementAmount--expense {
+  color: #dc2626;
+}
+
+.krProfitabilityPage__deleteButton {
+  border-radius: 12px;
+  border: 1px solid #fca5a5;
+  background: #fff1f2;
+  color: #b91c1c;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.krProfitabilityPage__deleteButton:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.krProfitabilityPage__emptyState {
+  color: #64748b;
+}
+
+.krProfitabilityPage__issue {
+  border-radius: 18px;
+  padding: 16px;
+}
+
+.krProfitabilityPage__issue--high {
+  border: 1px solid rgba(239, 68, 68, 0.28);
+  background: #fef2f2;
+}
+
+.krProfitabilityPage__issue--medium {
+  border: 1px solid rgba(245, 158, 11, 0.28);
+  background: #fffbeb;
+}
+
+.krProfitabilityPage__issue--low {
+  border: 1px solid rgba(59, 130, 246, 0.28);
+  background: #eff6ff;
+}
+
+.krProfitabilityPage__issueHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.krProfitabilityPage__issueBadge {
+  border-radius: 999px;
+  padding: 6px 10px;
+  background: #e2e8f0;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.krProfitabilityPage__issueDescription {
+  margin-top: 10px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.krProfitabilityPage__issueImpact {
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__recommendation {
+  border-radius: 18px;
+  border: 1px solid rgba(34, 197, 94, 0.2);
+  background: #f0fdf4;
+  padding: 16px;
+}
+
+.krProfitabilityPage__recommendationDescription {
+  margin-top: 10px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.krProfitabilityPage__recommendationImpact {
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #15803d;
+}
+
+.krProfitabilityPage__stateCard {
+  border-radius: 28px;
+  border: 1px solid #dbe4ee;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 24px;
+  box-shadow: 0 14px 34px rgba(148, 163, 184, 0.12);
+}
+
+.krProfitabilityPage__stateCard--error {
+  border-color: rgba(239, 68, 68, 0.25);
+}
+
+.krProfitabilityPage__stateTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__stateText {
+  margin-top: 10px;
+  color: #64748b;
+}
+
+.krProfitabilityPage__stateText--error {
+  color: #dc2626;
+}
+
+/* =========================================================
+   BREAKDOWN
+========================================================= */
+
+.krProfitabilityPage__expenseBreakdown {
+  display: grid;
+  gap: 12px;
+  max-height: 320px;
+  overflow-y: auto;
+  padding-right: 6px;
+  margin-top: 2px;
+}
+
+.krProfitabilityPage__expenseBreakdown::-webkit-scrollbar {
+  width: 8px;
+}
+
+.krProfitabilityPage__expenseBreakdown::-webkit-scrollbar-track {
+  background: #e2e8f0;
+  border-radius: 999px;
+}
+
+.krProfitabilityPage__expenseBreakdown::-webkit-scrollbar-thumb {
+  background: #93c5fd;
+  border-radius: 999px;
+}
+
+.krProfitabilityPage__expenseBreakdown {
+  scrollbar-width: thin;
+  scrollbar-color: #93c5fd #e2e8f0;
+}
+
+.krProfitabilityPage__expenseBreakdownItem {
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  padding: 16px;
+  box-shadow: 0 8px 20px rgba(148, 163, 184, 0.08);
+}
+
+.krProfitabilityPage__expenseBreakdownBar {
+  margin-top: 12px;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.krProfitabilityPage__expenseBreakdownBarFill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+}
+
+.krProfitabilityPage__movementsList {
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 6px;
+  align-content: start;
+}
+
+.krProfitabilityPage__movementsList::-webkit-scrollbar {
+  width: 8px;
+}
+
+.krProfitabilityPage__movementsList::-webkit-scrollbar-track {
+  background: #e2e8f0;
+  border-radius: 999px;
+}
+
+.krProfitabilityPage__movementsList::-webkit-scrollbar-thumb {
+  background: #93c5fd;
+  border-radius: 999px;
+}
+
+.krProfitabilityPage__movementsList {
+  scrollbar-width: thin;
+  scrollbar-color: #93c5fd #e2e8f0;
+}
+
+/* =========================================================
+   TENDÊNCIA / GRÁFICO
+========================================================= */
+
+.krProfitabilityPage__trendSection {
+  display: grid;
+  gap: 18px;
+  overflow: hidden;
+}
+
+.krProfitabilityPage__trendSectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.krProfitabilityPage__trendHeaderInfo {
+  margin-left: auto;
+}
+
+.krProfitabilityPage__trendHeaderPill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  border-radius: 18px;
+  border: 1px solid #dbe4ee;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  padding: 10px 14px;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 10px 26px rgba(148, 163, 184, 0.08);
+  text-align: right;
+}
+
+.krProfitabilityPage__trendHoverSummary {
+  min-width: 220px;
+  border-radius: 18px;
+  border: 1px solid #dbe4ee;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  padding: 12px 14px;
+  box-shadow: 0 10px 26px rgba(148, 163, 184, 0.08);
+}
+
+.krProfitabilityPage__trendHoverSummaryTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.krProfitabilityPage__trendHoverSummaryLabel {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.krProfitabilityPage__trendHoverSummaryMetricDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  display: inline-block;
+  flex: 0 0 auto;
+  background: currentColor;
+}
+
+.krProfitabilityPage__trendHoverSummaryMetric {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #475569;
+}
+
+.krProfitabilityPage__trendHoverSummaryValue {
+  margin-top: 6px;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+.krProfitabilityPage__trendMetricChips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.krProfitabilityPage__trendMetricChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #1f2937;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex: 0 0 auto;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease,
+    color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.krProfitabilityPage__trendMetricChip:hover {
+  transform: translateY(-1px);
+  border-color: #93c5fd;
+  background: #f8fafc;
+}
+
+.krProfitabilityPage__trendMetricChip--active {
+  border-color: #93c5fd;
+  background: #eff6ff;
+}
+
+.krProfitabilityPage__compareButton {
+  margin-left: 0;
+}
+
+.krProfitabilityPage__compareButton--active {
+  border-color: #6366f1;
+  background: #eef2ff;
+  color: #4338ca;
+}
+
+.krProfitabilityPage__trendMetricChipDot,
+.krProfitabilityPage__trendLegendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  display: inline-block;
+  flex: 0 0 auto;
+  background: currentColor;
+}
+
+.krProfitabilityPage__trendClassicChart {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.krProfitabilityPage__trendYAxis {
+  position: relative;
+  height: 320px;
+}
+
+.krProfitabilityPage__trendYAxisTick {
+  position: absolute;
+  left: 0;
+  transform: translateY(-50%);
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.krProfitabilityPage__trendScrollViewport {
+  position: relative;
+  overflow-x: auto;
+  overflow-y: hidden;
+  cursor: grab;
+  user-select: none;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.krProfitabilityPage__trendScrollViewport::-webkit-scrollbar {
+  display: none;
+}
+
+.krProfitabilityPage__trendScrollViewport:active {
+  cursor: grabbing;
+}
+
+.krProfitabilityPage__trendScrollableContent {
+  position: relative;
+}
+
+.krProfitabilityPage__trendScrollableContent--stretch {
+  min-width: 100%;
+}
+
+.krProfitabilityPage__trendPlotArea {
+  position: relative;
+  height: 320px;
+  border-radius: 24px;
+  border: 1px solid #dbe4ee;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.96),
+    rgba(248, 250, 252, 0.98)
+  );
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.krProfitabilityPage__trendPlotArea--stretch {
+  width: 100%;
+}
+
+.krProfitabilityPage__trendGridLines {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.krProfitabilityPage__trendGridLine {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 1px dashed #d7dee8;
+}
+
+.krProfitabilityPage__trendHoverColumn {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  border-left: 1px solid rgba(59, 130, 246, 0.12);
+  border-right: 1px solid rgba(59, 130, 246, 0.12);
+  background: linear-gradient(
+    180deg,
+    rgba(59, 130, 246, 0.08) 0%,
+    rgba(59, 130, 246, 0.03) 100%
+  );
+  pointer-events: none;
+}
+
+.krProfitabilityPage__trendCrosshairLine {
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  z-index: 4;
+  width: 1px;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    180deg,
+    rgba(59, 130, 246, 0.06) 0%,
+    rgba(59, 130, 246, 0.38) 18%,
+    rgba(59, 130, 246, 0.38) 82%,
+    rgba(59, 130, 246, 0.06) 100%
+  );
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.08);
+  pointer-events: none;
+}
+
+.krProfitabilityPage__trendChart {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 320px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.krProfitabilityPage__trendLine {
+  fill: none !important;
+  stroke-width: 4px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.krProfitabilityPage__trendLine--previous {
+  opacity: 0.35;
+  stroke-width: 3px;
+  stroke-dasharray: 10 8;
+}
+
+.krProfitabilityPage__trendPointHalo {
+  opacity: 0.18;
+  stroke: none;
+  pointer-events: none;
+}
+
+.krProfitabilityPage__trendPoint {
+  stroke: #ffffff;
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+  transition:
+    transform 0.15s ease,
+    r 0.15s ease,
+    stroke-width 0.15s ease,
+    filter 0.15s ease;
+}
+
+.krProfitabilityPage__trendPoint--active {
+  stroke-width: 3px;
+  filter: drop-shadow(0 0 10px rgba(15, 23, 42, 0.14));
+}
+
+.krProfitabilityPage__trendHoverZones {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+}
+
+.krProfitabilityPage__trendHoverZone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: transparent;
+}
+
+.krProfitabilityPage__trendXAxis {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 12px;
+  width: 100%;
+}
+
+.krProfitabilityPage__trendXAxisLabel {
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  padding: 0 2px;
+}
+
+.krProfitabilityPage__trendLegend {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.krProfitabilityPage__trendLegendItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 18px;
+  border: 1px solid #dbe4ee;
+  background: #ffffff;
+  padding: 12px 14px;
+}
+
+.krProfitabilityPage__trendLegendLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.krProfitabilityPage__trendLegendValue {
+  margin-top: 4px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+/* cores do gráfico */
+
+.krProfitabilityPage__trendColor--revenue {
+  color: #2563eb;
+  stroke: #2563eb;
+  fill: #2563eb;
+}
+
+.krProfitabilityPage__trendColor--appointments {
+  color: #0f766e;
+  stroke: #0f766e;
+  fill: #0f766e;
+}
+
+.krProfitabilityPage__trendColor--additional {
+  color: #7c3aed;
+  stroke: #7c3aed;
+  fill: #7c3aed;
+}
+
+.krProfitabilityPage__trendColor--expenses {
+  color: #ea580c;
+  stroke: #ea580c;
+  fill: #ea580c;
+}
+
+.krProfitabilityPage__trendColor--net {
+  color: #16a34a;
+  stroke: #16a34a;
+  fill: #16a34a;
+}
+
+/* =========================================================
+   DARK MODE
+========================================================= */
+
+[data-theme="dark"] .krProfitabilityPage {
+  background: transparent;
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .krProfitabilityPage.krProfitabilityPage--error {
+  background: transparent;
+}
+
+[data-theme="dark"] .krProfitabilityPage__title,
+[data-theme="dark"] .krProfitabilityPage__heroScore,
+[data-theme="dark"] .krProfitabilityPage__sectionTitle,
+[data-theme="dark"] .krProfitabilityPage__sectionTitle--small,
+[data-theme="dark"] .krProfitabilityPage__driverLabel,
+[data-theme="dark"] .krProfitabilityPage__cardValue,
+[data-theme="dark"] .krProfitabilityPage__subValue,
+[data-theme="dark"] .krProfitabilityPage__listTitle,
+[data-theme="dark"] .krProfitabilityPage__listValueAmount,
+[data-theme="dark"] .krProfitabilityPage__issueImpact,
+[data-theme="dark"] .krProfitabilityPage__stateTitle,
+[data-theme="dark"] .krProfitabilityPage__trendLegendValue,
+[data-theme="dark"] .krProfitabilityPage__trendHoverSummaryValue {
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .krProfitabilityPage__subtitle,
+[data-theme="dark"] .krProfitabilityPage__cardLabel,
+[data-theme="dark"] .krProfitabilityPage__subLabel,
+[data-theme="dark"] .krProfitabilityPage__listMeta,
+[data-theme="dark"] .krProfitabilityPage__listValueMeta,
+[data-theme="dark"] .krProfitabilityPage__emptyState,
+[data-theme="dark"] .krProfitabilityPage__stateText,
+[data-theme="dark"] .krProfitabilityPage__driverTone--neutral,
+[data-theme="dark"] .krProfitabilityPage__trendYAxisTick,
+[data-theme="dark"] .krProfitabilityPage__trendXAxisLabel,
+[data-theme="dark"] .krProfitabilityPage__trendLegendLabel,
+[data-theme="dark"] .krProfitabilityPage__trendHoverSummaryLabel,
+[data-theme="dark"] .krProfitabilityPage__trendHoverSummaryMetric,
+[data-theme="dark"] .krProfitabilityPage__trendHeaderPill {
+  color: rgba(226, 232, 240, 0.68);
+}
+
+[data-theme="dark"] .krProfitabilityPage__cardHelper,
+[data-theme="dark"] .krProfitabilityPage__subHelper,
+[data-theme="dark"] .krProfitabilityPage__heroDelta,
+[data-theme="dark"] .krProfitabilityPage__issueDescription,
+[data-theme="dark"] .krProfitabilityPage__recommendationDescription {
+  color: rgba(226, 232, 240, 0.8);
+}
+
+[data-theme="dark"] .krProfitabilityPage__periodButton {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+  color: #f8fafc;
+  box-shadow: none;
+}
+
+[data-theme="dark"] .krProfitabilityPage__periodButton:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] .krProfitabilityPage__periodButton--active {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+[data-theme="dark"] .krProfitabilityPage__actionButton {
+  border: 1px solid rgba(74, 222, 128, 0.24);
+  background: rgba(74, 222, 128, 0.12);
+  color: #dcfce7;
+  box-shadow: none;
+}
+
+[data-theme="dark"] .krProfitabilityPage__actionButton:hover {
+  background: rgba(74, 222, 128, 0.18);
+}
+
+[data-theme="dark"] .krProfitabilityPage__heroBadge,
+[data-theme="dark"] .krProfitabilityPage__issueBadge {
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .krProfitabilityPage__hero--healthy,
+[data-theme="dark"] .krProfitabilityPage__hero--warning,
+[data-theme="dark"] .krProfitabilityPage__hero--critical,
+[data-theme="dark"] .krProfitabilityPage__card,
+[data-theme="dark"] .krProfitabilityPage__card2,
+[data-theme="dark"] .krProfitabilityPage__stateCard,
+[data-theme="dark"] .krProfitabilityPage__driverCard,
+[data-theme="dark"] .krProfitabilityPage__subCard,
+[data-theme="dark"] .krProfitabilityPage__listItem,
+[data-theme="dark"] .krProfitabilityPage__expenseBreakdownItem,
+[data-theme="dark"] .krProfitabilityPage__trendPlotArea,
+[data-theme="dark"] .krProfitabilityPage__trendLegendItem,
+[data-theme="dark"] .krProfitabilityPage__trendHeaderPill,
+[data-theme="dark"] .krProfitabilityPage__trendHoverSummary {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.03),
+    0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+[data-theme="dark"] .krProfitabilityPage__card,
+[data-theme="dark"] .krProfitabilityPage__card2,
+[data-theme="dark"] .krProfitabilityPage__stateCard,
+[data-theme="dark"] .krProfitabilityPage__driverCard,
+[data-theme="dark"] .krProfitabilityPage__subCard,
+[data-theme="dark"] .krProfitabilityPage__listItem,
+[data-theme="dark"] .krProfitabilityPage__expenseBreakdownItem,
+[data-theme="dark"] .krProfitabilityPage__trendPlotArea,
+[data-theme="dark"] .krProfitabilityPage__trendLegendItem,
+[data-theme="dark"] .krProfitabilityPage__trendHeaderPill,
+[data-theme="dark"] .krProfitabilityPage__trendHoverSummary {
+  background: linear-gradient(
+    180deg,
+    rgba(9, 14, 28, 0.96) 0%,
+    rgba(12, 18, 34, 0.94) 100%
+  );
+}
+
+[data-theme="dark"] .krProfitabilityPage__hero--healthy {
+  background: linear-gradient(
+    180deg,
+    rgba(9, 28, 22, 0.98) 0%,
+    rgba(12, 34, 26, 0.96) 100%
+  );
+}
+
+[data-theme="dark"] .krProfitabilityPage__hero--warning {
+  background: linear-gradient(
+    180deg,
+    rgba(34, 24, 10, 0.98) 0%,
+    rgba(44, 30, 12, 0.96) 100%
+  );
+}
+
+[data-theme="dark"] .krProfitabilityPage__hero--critical {
+  background: linear-gradient(
+    180deg,
+    rgba(34, 14, 18, 0.98) 0%,
+    rgba(40, 16, 20, 0.96) 100%
+  );
+}
+
+[data-theme="dark"] .krProfitabilityPage__rankBadge {
+  background: rgba(96, 165, 250, 0.18);
+  color: #93c5fd;
+}
+
+[data-theme="dark"] .krProfitabilityPage__movementAmount--income,
+[data-theme="dark"] .krProfitabilityPage__resultValue--positive,
+[data-theme="dark"] .krProfitabilityPage__subHelperStrong--positive,
+[data-theme="dark"] .krProfitabilityPage__driverTone--positive,
+[data-theme="dark"] .krProfitabilityPage__heroDeltaValue--positive,
+[data-theme="dark"] .krProfitabilityPage__recommendationImpact {
+  color: #4ade80;
+}
+
+[data-theme="dark"] .krProfitabilityPage__movementAmount--expense,
+[data-theme="dark"] .krProfitabilityPage__resultValue--negative,
+[data-theme="dark"] .krProfitabilityPage__subHelperStrong--negative,
+[data-theme="dark"] .krProfitabilityPage__driverTone--negative,
+[data-theme="dark"] .krProfitabilityPage__heroDeltaValue--negative,
+[data-theme="dark"] .krProfitabilityPage__stateText--error {
+  color: #f87171;
+}
+
+[data-theme="dark"] .krProfitabilityPage__lossCard--cancelled {
+  border: 1px solid rgba(248, 113, 113, 0.16);
+  background: rgba(127, 29, 29, 0.32);
+}
+
+[data-theme="dark"] .krProfitabilityPage__lossCard--noShow {
+  border: 1px solid rgba(251, 191, 36, 0.16);
+  background: rgba(120, 53, 15, 0.28);
+}
+
+[data-theme="dark"] .krProfitabilityPage__lossLabel--cancelled {
+  color: #fca5a5;
+}
+
+[data-theme="dark"] .krProfitabilityPage__lossLabel--noShow {
+  color: #fcd34d;
+}
+
+[data-theme="dark"] .krProfitabilityPage__lossHelper--cancelled {
+  color: #fecaca;
+}
+
+[data-theme="dark"] .krProfitabilityPage__lossHelper--noShow {
+  color: #fde68a;
+}
+
+[data-theme="dark"] .krProfitabilityPage__resultBox--positive {
+  border: 1px solid rgba(74, 222, 128, 0.16);
+  background: rgba(6, 78, 59, 0.28);
+}
+
+[data-theme="dark"] .krProfitabilityPage__resultBox--negative {
+  border: 1px solid rgba(248, 113, 113, 0.16);
+  background: rgba(127, 29, 29, 0.28);
+}
+
+[data-theme="dark"] .krProfitabilityPage__deleteButton {
+  border: 1px solid rgba(248, 113, 113, 0.2);
+  background: rgba(127, 29, 29, 0.24);
+  color: #fecaca;
+}
+
+[data-theme="dark"] .krProfitabilityPage__issue--high {
+  border: 1px solid rgba(248, 113, 113, 0.16);
+  background: rgba(127, 29, 29, 0.32);
+}
+
+[data-theme="dark"] .krProfitabilityPage__issue--medium {
+  border: 1px solid rgba(251, 191, 36, 0.16);
+  background: rgba(120, 53, 15, 0.28);
+}
+
+[data-theme="dark"] .krProfitabilityPage__issue--low {
+  border: 1px solid rgba(96, 165, 250, 0.16);
+  background: rgba(30, 41, 59, 0.42);
+}
+
+[data-theme="dark"] .krProfitabilityPage__recommendation {
+  border: 1px solid rgba(74, 222, 128, 0.16);
+  background: rgba(6, 78, 59, 0.28);
+}
+
+[data-theme="dark"] .krProfitabilityPage__stateCard--error {
+  border-color: rgba(248, 113, 113, 0.18);
+}
+
+[data-theme="dark"] .krProfitabilityPage__expenseBreakdown::-webkit-scrollbar-track,
+[data-theme="dark"] .krProfitabilityPage__movementsList::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .krProfitabilityPage__expenseBreakdown::-webkit-scrollbar-thumb,
+[data-theme="dark"] .krProfitabilityPage__movementsList::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+[data-theme="dark"] .krProfitabilityPage__expenseBreakdown,
+[data-theme="dark"] .krProfitabilityPage__movementsList {
+  scrollbar-color: rgba(148, 163, 184, 0.55) rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .krProfitabilityPage__expenseBreakdownBar {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .krProfitabilityPage__expenseBreakdownBarFill {
+  background: linear-gradient(
+    90deg,
+    rgba(203, 213, 225, 0.95) 0%,
+    rgba(148, 163, 184, 0.9) 100%
+  );
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendGridLine {
+  border-top: 1px dashed rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendMetricChip,
+[data-theme="dark"] .krProfitabilityPage__compareButton {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendMetricChip:hover,
+[data-theme="dark"] .krProfitabilityPage__compareButton:hover {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendMetricChip--active {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+[data-theme="dark"] .krProfitabilityPage__compareButton--active {
+  background: rgba(99, 102, 241, 0.18);
+  border-color: rgba(129, 140, 248, 0.35);
+  color: #c7d2fe;
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendLine {
+  fill: none !important;
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendLine--previous {
+  opacity: 0.42;
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendPoint {
+  stroke: rgba(15, 23, 42, 0.95);
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendPointHalo {
+  opacity: 0.22;
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendHoverColumn {
+  border-left: 1px solid rgba(96, 165, 250, 0.16);
+  border-right: 1px solid rgba(96, 165, 250, 0.16);
+  background: linear-gradient(
+    180deg,
+    rgba(96, 165, 250, 0.12) 0%,
+    rgba(96, 165, 250, 0.04) 100%
+  );
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendCrosshairLine {
+  background: linear-gradient(
+    180deg,
+    rgba(96, 165, 250, 0.08) 0%,
+    rgba(96, 165, 250, 0.48) 18%,
+    rgba(96, 165, 250, 0.48) 82%,
+    rgba(96, 165, 250, 0.08) 100%
+  );
+  box-shadow: 0 0 8px rgba(96, 165, 250, 0.12);
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendColor--revenue {
+  color: #60a5fa;
+  stroke: #60a5fa;
+  fill: #60a5fa;
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendColor--appointments {
+  color: #2dd4bf;
+  stroke: #2dd4bf;
+  fill: #2dd4bf;
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendColor--additional {
+  color: #8b5cf6;
+  stroke: #8b5cf6;
+  fill: #8b5cf6;
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendColor--expenses {
+  color: #fb923c;
+  stroke: #fb923c;
+  fill: #fb923c;
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendColor--net {
+  color: #4ade80;
+  stroke: #4ade80;
+  fill: #4ade80;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1200px) {
+  .krProfitabilityPage__statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .krProfitabilityPage__splitGrid,
+  .krProfitabilityPage__twoColGrid,
+  .krProfitabilityPage__hero {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .krProfitabilityPage__statsGrid,
+  .krProfitabilityPage__subGrid--twoCols {
+    grid-template-columns: 1fr;
+  }
+
+  .krProfitabilityPage__heroScore {
+    font-size: 54px;
+  }
+
+  .krProfitabilityPage__title {
+    font-size: 28px;
+  }
+
+  .krProfitabilityPage__listItemGrid,
+  .krProfitabilityPage__movementItem {
+    grid-template-columns: 1fr;
+  }
+
+  .krProfitabilityPage__listValue,
+  .krProfitabilityPage__movementAmount,
+  .krProfitabilityPage__movementActions {
+    text-align: left;
+    justify-items: start;
+  }
+
+  .krProfitabilityPage__expenseBreakdown {
+    max-height: 260px;
+  }
+
+  .krProfitabilityPage__trendClassicChart {
+    grid-template-columns: 58px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .krProfitabilityPage__trendSectionHeader {
+    align-items: stretch;
+  }
+
+  .krProfitabilityPage__trendHeaderInfo {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .krProfitabilityPage__trendHoverSummary,
+  .krProfitabilityPage__trendHeaderPill {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .krProfitabilityPage__trendMetricChips {
+    gap: 8px;
+  }
+
+  .krProfitabilityPage__trendMetricChip,
+  .krProfitabilityPage__compareButton {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+
+  .krProfitabilityPage__trendLegend {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+  }
+}
+.krProfitabilityPage__trendHoverComparison {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #e2e8f0;
+  display: grid;
+  gap: 8px;
+}
+
+.krProfitabilityPage__trendHoverComparisonRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.krProfitabilityPage__trendHoverComparisonRow strong {
+  font-size: 13px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendHoverComparison {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendHoverComparisonRow {
+  color: rgba(226, 232, 240, 0.78);
+}
+
+[data-theme="dark"] .krProfitabilityPage__trendHoverComparisonRow strong {
+  color: #f8fafc;
+}

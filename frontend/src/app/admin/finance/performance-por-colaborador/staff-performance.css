@@ -1,0 +1,1466 @@
+/* =========================================================
+   PAGE WRAPPER
+========================================================= */
+
+.krStaffPerformancePremiumPage {
+  min-height: 100%;
+  background: transparent;
+  color: #0f172a;
+}
+
+.krStaffPerformancePremiumPage__container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  gap: 22px;
+  align-content: start;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.krStaffPerformanceHero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px;
+  align-items: start;
+  border-radius: 28px;
+  padding: 24px;
+  border: 1px solid rgba(59, 130, 246, 0.14);
+  background: linear-gradient(135deg, #f7fbff 0%, #ffffff 68%);
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.06);
+}
+
+.krStaffPerformanceHero__content {
+  display: grid;
+  gap: 12px;
+}
+
+.krStaffPerformanceHero__eyebrow {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.krStaffPerformanceHero__title {
+  margin: 0;
+  font-size: 36px;
+  line-height: 1.02;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  color: #0f172a;
+}
+
+.krStaffPerformanceHero__subtitle {
+  margin: 0;
+  max-width: 860px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #475569;
+}
+
+.krStaffPerformanceHero__stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.krStaffPerformanceHeroStat {
+  min-width: 0;
+  border-radius: 20px;
+  padding: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 24px rgba(148, 163, 184, 0.08);
+}
+
+.krStaffPerformanceHeroStat__label {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.krStaffPerformanceHeroStat__value {
+  display: block;
+  margin-top: 8px;
+  font-size: 28px;
+  line-height: 1.05;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+/* =========================================================
+   BASE SECTION LAYOUT
+========================================================= */
+
+.krStaffPerformancePage {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.krStaffPerformanceInsights,
+.krStaffPerformanceOverview,
+.krStaffPerformanceDetail,
+.krStaffPerformanceCompare {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.krStaffPerformanceSectionHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.krStaffPerformanceSectionHead__eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.krStaffPerformanceSectionHead__title {
+  margin: 0;
+  font-size: clamp(22px, 2vw, 30px);
+  line-height: 1.08;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: #0f172a;
+}
+
+/* =========================================================
+   INSIGHTS
+========================================================= */
+
+.krStaffPerformanceInsightsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.krStaffPerformanceInsightCard {
+  min-width: 0;
+  min-height: 156px;
+  border-radius: 24px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.04);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.krStaffPerformanceInsightCard.is-top {
+  background: linear-gradient(
+    180deg,
+    rgba(239, 249, 242, 0.98) 0%,
+    rgba(227, 245, 234, 0.96) 100%
+  );
+}
+
+.krStaffPerformanceInsightCard.is-risk {
+  background: linear-gradient(
+    180deg,
+    rgba(254, 242, 242, 0.98) 0%,
+    rgba(253, 232, 232, 0.96) 100%
+  );
+}
+
+.krStaffPerformanceInsightCard.is-opportunity {
+  background: linear-gradient(
+    180deg,
+    rgba(239, 246, 255, 0.98) 0%,
+    rgba(224, 231, 255, 0.96) 100%
+  );
+}
+
+.krStaffPerformanceInsightCard.is-low {
+  background: linear-gradient(
+    180deg,
+    rgba(250, 250, 249, 0.98) 0%,
+    rgba(245, 245, 244, 0.96) 100%
+  );
+}
+
+.krStaffPerformanceInsightCard__eyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.krStaffPerformanceInsightCard__text {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* =========================================================
+   OVERVIEW CARDS
+========================================================= */
+
+.krStaffPerformanceOverviewGrid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.krStaffPerformanceCard {
+  grid-column: span 4;
+  appearance: none;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(248, 250, 252, 0.94));
+  border-radius: 24px;
+  padding: 18px;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    background 160ms ease;
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78);
+}
+
+.krStaffPerformanceCard:hover {
+  transform: translateY(-2px);
+  border-color: rgba(59, 130, 246, 0.28);
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.82);
+}
+
+.krStaffPerformanceCard.is-selected {
+  border-color: rgba(59, 130, 246, 0.36);
+  box-shadow:
+    0 20px 44px rgba(59, 130, 246, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.86);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.99),
+    rgba(239, 246, 255, 0.97)
+  );
+}
+
+.krStaffPerformanceCard__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.krStaffPerformanceCard__identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.krStaffPerformanceCard__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #60a5fa, #2563eb);
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.14);
+  flex: 0 0 auto;
+}
+
+.krStaffPerformanceCard__name {
+  display: block;
+  font-size: 16px;
+  line-height: 1.2;
+  font-weight: 800;
+  color: #0f172a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.krStaffPerformanceCard__meta {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.krStaffPerformanceCard__badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.krStaffPerformanceBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.krStaffPerformanceBadge.is-top {
+  background: rgba(22, 163, 74, 0.12);
+  color: #15803d;
+}
+
+.krStaffPerformanceBadge.is-risk {
+  background: rgba(220, 38, 38, 0.12);
+  color: #b91c1c;
+}
+
+.krStaffPerformanceCard__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.krStaffPerformanceCard__metric {
+  border-radius: 18px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(255, 255, 255, 0.76);
+  padding: 12px 14px;
+}
+
+.krStaffPerformanceCard__metric span {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.krStaffPerformanceCard__metric strong {
+  display: block;
+  font-size: 18px;
+  line-height: 1.1;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+/* =========================================================
+   TREND MINI
+========================================================= */
+
+.krStaffTrendMini__row {
+  display: grid;
+  gap: 8px;
+}
+
+.krStaffTrendMini__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.krStaffTrendMini__head span {
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.krStaffTrendMini__delta {
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.krStaffTrendMini__delta.is-up {
+  color: #16a34a;
+}
+
+.krStaffTrendMini__delta.is-down {
+  color: #dc2626;
+}
+
+.krStaffTrendMini__delta.is-stable {
+  color: #475569;
+}
+
+.krStaffTrendMini__bars {
+  display: grid;
+  gap: 8px;
+}
+
+.krStaffTrendMini__barGroup {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.krStaffTrendMini__barLabel {
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.krStaffTrendMini__track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.16);
+  overflow: hidden;
+}
+
+.krStaffTrendMini__fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.krStaffTrendMini__fill.is-previous {
+  background: rgba(148, 163, 184, 0.6);
+}
+
+.krStaffTrendMini__fill.is-current {
+  background: #334155;
+}
+
+.krStaffTrendMini__fill.is-current.is-up {
+  background: linear-gradient(90deg, #16a34a 0%, #4ade80 100%);
+}
+
+.krStaffTrendMini__fill.is-current.is-down {
+  background: linear-gradient(90deg, #dc2626 0%, #f87171 100%);
+}
+
+.krStaffTrendMini__fill.is-current.is-stable {
+  background: linear-gradient(90deg, #475569 0%, #94a3b8 100%);
+}
+
+.krStaffTrendMini__value {
+  font-size: 11px;
+  font-weight: 800;
+  color: #0f172a;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   DETAIL GRID
+========================================================= */
+
+.krStaffPerformanceDetailGrid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.krStaffPerformancePanel {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 28px;
+  padding: 20px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(248, 250, 252, 0.94));
+  box-shadow:
+    0 12px 34px rgba(15, 23, 42, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78);
+}
+
+.krStaffPerformancePanel--metrics {
+  grid-column: 1 / -1;
+}
+
+.krStaffPerformancePanel--services {
+  grid-column: span 4;
+}
+
+.krStaffPerformancePanel--cancelled {
+  grid-column: span 4;
+}
+
+.krStaffPerformancePanel--evolution {
+  grid-column: span 4;
+}
+
+.krStaffPerformancePanel--insight {
+  grid-column: 1 / -1;
+}
+
+.krStaffPerformancePanel--heatmap {
+  grid-column: 1 / -1;
+  position: relative;
+  z-index: 1;
+}
+
+.krStaffPerformancePanel__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.krStaffPerformancePanel__eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.krStaffPerformancePanel__title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.15;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+/* =========================================================
+   METRICS PANEL
+========================================================= */
+
+.krStaffPerformanceMetricGrid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.krStaffPerformanceMetricCard {
+  border-radius: 22px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(248, 250, 252, 0.86));
+  padding: 16px;
+}
+
+.krStaffPerformanceMetricCard span {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.krStaffPerformanceMetricCard strong {
+  display: block;
+  font-size: 24px;
+  line-height: 1.05;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+/* =========================================================
+   SERVICES / LOSSES
+========================================================= */
+
+.krStaffPerformanceTopServices {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.krStaffPerformanceTopServiceItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(255, 255, 255, 0.8);
+  padding: 14px 16px;
+}
+
+.krStaffPerformanceTopServiceItem__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.krStaffPerformanceTopServiceItem__rank {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(59, 130, 246, 0.1);
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 800;
+  flex: 0 0 auto;
+}
+
+.krStaffPerformanceTopServiceItem__name {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.krStaffPerformanceTopServiceItem__meta {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.krStaffPerformanceTopServiceItem__value {
+  font-size: 16px;
+  font-weight: 900;
+  color: #0f172a;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   INSIGHT PANEL
+========================================================= */
+
+.krStaffPerformanceInsight {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  min-height: 100%;
+}
+
+.krStaffPerformanceInsight__text {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #334155;
+  word-break: break-word;
+}
+
+.krStaffPerformanceInsightMeta {
+  display: grid;
+  gap: 10px;
+}
+
+.krStaffPerformanceInsightMeta__item {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.04);
+}
+
+.krStaffPerformanceInsightMeta__item span {
+  min-width: 0;
+  font-size: 13px;
+  color: #475569;
+}
+
+.krStaffPerformanceInsightMeta__item strong {
+  min-width: 0;
+  max-width: 58%;
+  text-align: right;
+  font-size: 14px;
+  font-weight: 900;
+  color: #0f172a;
+  word-break: break-word;
+}
+
+.krStaffPerformanceAlertList {
+  display: grid;
+  gap: 10px;
+}
+
+.krStaffPerformanceAlertCard {
+  border-radius: 18px;
+  padding: 14px 16px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.krStaffPerformanceAlertCard.is-warning {
+  background: rgba(254, 242, 242, 0.9);
+  border-color: rgba(248, 113, 113, 0.2);
+}
+
+.krStaffPerformanceAlertCard.is-opportunity {
+  background: rgba(239, 249, 242, 0.9);
+  border-color: rgba(74, 222, 128, 0.2);
+}
+
+.krStaffPerformanceAlertCard.is-info {
+  background: rgba(239, 246, 255, 0.9);
+  border-color: rgba(96, 165, 250, 0.2);
+}
+
+.krStaffPerformanceAlertCard__title {
+  display: block;
+  font-size: 14px;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.krStaffPerformanceAlertCard__text {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #334155;
+}
+
+/* =========================================================
+   EVOLUTION PANEL
+========================================================= */
+
+.krStaffPerformanceEvolution {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 100%;
+}
+
+.krStaffPerformanceEvolution__text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #475569;
+}
+
+.krStaffPerformanceEvolution__rows {
+  display: grid;
+  gap: 14px;
+}
+
+/* =========================================================
+   COMPARE
+========================================================= */
+
+.krStaffPerformanceCompareBox {
+  border-radius: 28px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(248, 250, 252, 0.94));
+  box-shadow:
+    0 12px 34px rgba(15, 23, 42, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.78);
+  padding: 20px;
+  display: grid;
+  gap: 18px;
+}
+
+.krStaffPerformanceCompareControls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 260px));
+  gap: 14px;
+}
+
+.krStaffPerformanceSelectField {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.krStaffPerformanceSelectField span {
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.krStaffPerformanceSelectField select {
+  appearance: none;
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(255, 255, 255, 0.96);
+  color: #0f172a;
+  font-size: 14px;
+  font-weight: 600;
+  outline: none;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.krStaffPerformanceSelectField select:focus {
+  border-color: rgba(59, 130, 246, 0.38);
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+.krStaffPerformanceCompareTable {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.krStaffPerformanceCompareTable__header,
+.krStaffPerformanceCompareTable__row {
+  display: grid;
+  grid-template-columns: minmax(160px, 1fr) minmax(140px, 180px) minmax(140px, 180px);
+  gap: 12px;
+  align-items: center;
+}
+
+.krStaffPerformanceCompareTable__header {
+  font-size: 13px;
+  font-weight: 800;
+  color: #0f172a;
+  padding: 0 4px;
+}
+
+.krStaffPerformanceCompareTable__header > div:not(:first-child) {
+  text-align: center;
+}
+
+.krStaffPerformanceCompareTable__metric {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+  padding: 0 4px;
+}
+
+.krStaffPerformanceCompareTable__value {
+  min-height: 52px;
+  border-radius: 18px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(255, 255, 255, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px 12px;
+  font-size: 15px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.krStaffPerformanceCompareTable__value.is-better {
+  border-color: rgba(16, 185, 129, 0.24);
+  background: rgba(236, 253, 245, 0.9);
+  color: #047857;
+}
+
+.krStaffPerformanceCompareTable__value.is-worse {
+  border-color: rgba(239, 68, 68, 0.22);
+  background: rgba(254, 242, 242, 0.92);
+  color: #b91c1c;
+}
+
+.krStaffPerformanceCompareTable__value.is-equal {
+  border-color: rgba(148, 163, 184, 0.18);
+  background: rgba(248, 250, 252, 0.9);
+  color: #0f172a;
+}
+
+/* =========================================================
+   STATE
+========================================================= */
+
+.krStaffPerformanceStateCard {
+  border-radius: 28px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.05);
+  padding: 24px;
+}
+
+.krStaffPerformanceStateCard--error {
+  border-color: rgba(239, 68, 68, 0.22);
+}
+
+.krStaffPerformanceStateCard__title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.krStaffPerformanceStateCard__text {
+  margin: 10px 0 0;
+  color: #64748b;
+}
+
+/* =========================================================
+   STAFF HEATMAP
+========================================================= */
+
+.krStaffHeatmap {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.krStaffHeatmap__header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.krStaffHeatmap__legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  max-width: 100%;
+}
+
+.krStaffHeatmap__legendLabel {
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.krStaffHeatmap__legendScale {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.krStaffHeatmap__legendCell {
+  width: 14px;
+  height: 14px;
+  border-radius: 5px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  display: inline-block;
+}
+
+.krStaffHeatmap__legendCell.is-empty {
+  background: rgba(148, 163, 184, 0.08);
+}
+
+.krStaffHeatmap__legendCell.is-level1 {
+  background: rgba(191, 219, 254, 0.55);
+}
+
+.krStaffHeatmap__legendCell.is-level2 {
+  background: rgba(147, 197, 253, 0.72);
+}
+
+.krStaffHeatmap__legendCell.is-level3 {
+  background: rgba(96, 165, 250, 0.86);
+}
+
+.krStaffHeatmap__legendCell.is-level4 {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+.krStaffHeatmap__gridWrap {
+  overflow-x: auto;
+  overflow-y: visible;
+  padding-bottom: 4px;
+  min-width: 0;
+}
+
+.krStaffHeatmap__top {
+  display: grid;
+  grid-template-columns: 64px repeat(13, minmax(42px, 1fr));
+  gap: 10px;
+  min-width: 760px;
+  margin-bottom: 10px;
+}
+
+.krStaffHeatmap__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 760px;
+}
+
+.krStaffHeatmap__row {
+  display: grid;
+  grid-template-columns: 64px repeat(13, minmax(42px, 1fr));
+  gap: 10px;
+}
+
+.krStaffHeatmap__weekday,
+.krStaffHeatmap__hour {
+  font-size: 12px;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.krStaffHeatmap__weekday {
+  justify-content: flex-start;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.krStaffHeatmap__hour {
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.krStaffHeatmap__cell {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  min-height: 42px;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 140ms ease,
+    box-shadow 140ms ease,
+    border-color 140ms ease,
+    filter 140ms ease;
+  overflow: hidden;
+}
+
+.krStaffHeatmap__cell::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.18),
+    rgba(255, 255, 255, 0)
+  );
+  pointer-events: none;
+}
+
+.krStaffHeatmap__cell:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  border-color: rgba(59, 130, 246, 0.2);
+  z-index: 1;
+}
+
+.krStaffHeatmap__cellValue {
+  position: relative;
+  z-index: 1;
+  line-height: 1;
+  font-size: 11px;
+  font-weight: 800;
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 120ms ease, transform 120ms ease;
+}
+
+.krStaffHeatmap__cell:hover .krStaffHeatmap__cellValue {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.krStaffHeatmap__cell.is-empty {
+  background: rgba(148, 163, 184, 0.08);
+  color: transparent;
+}
+
+.krStaffHeatmap__cell.is-level1 {
+  background: rgba(191, 219, 254, 0.55);
+  color: #1d4ed8;
+}
+
+.krStaffHeatmap__cell.is-level2 {
+  background: rgba(147, 197, 253, 0.72);
+  color: #1e40af;
+}
+
+.krStaffHeatmap__cell.is-level3 {
+  background: rgba(96, 165, 250, 0.86);
+  color: #ffffff;
+}
+
+.krStaffHeatmap__cell.is-level4 {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: #ffffff;
+}
+
+/* =========================================================
+   DARK MODE
+========================================================= */
+
+[data-theme="dark"] .krStaffPerformancePremiumPage {
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .krStaffPerformanceHero,
+[data-theme="dark"] .krStaffPerformanceHeroStat,
+[data-theme="dark"] .krStaffPerformanceCard,
+[data-theme="dark"] .krStaffPerformancePanel,
+[data-theme="dark"] .krStaffPerformanceInsightCard,
+[data-theme="dark"] .krStaffPerformanceCompareBox,
+[data-theme="dark"] .krStaffPerformanceStateCard {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(
+    180deg,
+    rgba(9, 14, 28, 0.96) 0%,
+    rgba(12, 18, 34, 0.94) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.03),
+    0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+[data-theme="dark"] .krStaffPerformanceHero__eyebrow,
+[data-theme="dark"] .krStaffPerformanceHero__subtitle,
+[data-theme="dark"] .krStaffPerformanceHeroStat__label,
+[data-theme="dark"] .krStaffPerformanceSectionHead__eyebrow,
+[data-theme="dark"] .krStaffPerformanceCard__meta,
+[data-theme="dark"] .krStaffPerformanceInsightCard__eyebrow,
+[data-theme="dark"] .krStaffPerformancePanel__eyebrow,
+[data-theme="dark"] .krStaffPerformanceTopServiceItem__meta,
+[data-theme="dark"] .krStaffPerformanceInsight__text,
+[data-theme="dark"] .krStaffPerformanceInsightMeta__item span,
+[data-theme="dark"] .krStaffPerformanceAlertCard__text,
+[data-theme="dark"] .krStaffPerformanceEvolution__text,
+[data-theme="dark"] .krStaffTrendMini__head span,
+[data-theme="dark"] .krStaffTrendMini__barLabel,
+[data-theme="dark"] .krStaffPerformanceSelectField span,
+[data-theme="dark"] .krStaffPerformanceStateCard__text {
+  color: rgba(226, 232, 240, 0.72);
+}
+
+[data-theme="dark"] .krStaffPerformanceHero__title,
+[data-theme="dark"] .krStaffPerformanceHeroStat__value,
+[data-theme="dark"] .krStaffPerformanceSectionHead__title,
+[data-theme="dark"] .krStaffPerformanceCard__name,
+[data-theme="dark"] .krStaffPerformanceCard__metric strong,
+[data-theme="dark"] .krStaffPerformancePanel__title,
+[data-theme="dark"] .krStaffPerformanceMetricCard strong,
+[data-theme="dark"] .krStaffPerformanceTopServiceItem__name,
+[data-theme="dark"] .krStaffPerformanceTopServiceItem__value,
+[data-theme="dark"] .krStaffPerformanceInsightCard__text,
+[data-theme="dark"] .krStaffPerformanceInsightMeta__item strong,
+[data-theme="dark"] .krStaffPerformanceAlertCard__title,
+[data-theme="dark"] .krStaffTrendMini__value,
+[data-theme="dark"] .krStaffPerformanceCompareTable__header,
+[data-theme="dark"] .krStaffPerformanceCompareTable__metric,
+[data-theme="dark"] .krStaffPerformanceCompareTable__value,
+[data-theme="dark"] .krStaffPerformanceStateCard__title {
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .krStaffPerformanceCard.is-selected {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 20, 40, 0.98) 0%,
+    rgba(15, 26, 48, 0.96) 100%
+  );
+  border-color: rgba(96, 165, 250, 0.28);
+}
+
+[data-theme="dark"] .krStaffPerformanceInsightCard.is-top {
+  background: linear-gradient(
+    180deg,
+    rgba(9, 28, 22, 0.98) 0%,
+    rgba(12, 34, 26, 0.96) 100%
+  );
+}
+
+[data-theme="dark"] .krStaffPerformanceInsightCard.is-risk {
+  background: linear-gradient(
+    180deg,
+    rgba(34, 14, 18, 0.98) 0%,
+    rgba(40, 16, 20, 0.96) 100%
+  );
+}
+
+[data-theme="dark"] .krStaffPerformanceInsightCard.is-opportunity {
+  background: linear-gradient(
+    180deg,
+    rgba(16, 23, 42, 0.98) 0%,
+    rgba(23, 37, 84, 0.96) 100%
+  );
+}
+
+[data-theme="dark"] .krStaffPerformanceInsightCard.is-low {
+  background: linear-gradient(
+    180deg,
+    rgba(24, 24, 27, 0.98) 0%,
+    rgba(39, 39, 42, 0.96) 100%
+  );
+}
+
+[data-theme="dark"] .krStaffPerformanceCard__metric,
+[data-theme="dark"] .krStaffPerformanceMetricCard,
+[data-theme="dark"] .krStaffPerformanceTopServiceItem,
+[data-theme="dark"] .krStaffPerformanceInsightMeta__item,
+[data-theme="dark"] .krStaffPerformanceCompareTable__value {
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="dark"] .krStaffPerformanceSelectField select {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .krStaffPerformanceSelectField select:focus {
+  border-color: rgba(96, 165, 250, 0.35);
+  box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.12);
+}
+
+[data-theme="dark"] .krStaffPerformanceBadge.is-top {
+  background: rgba(74, 222, 128, 0.12);
+  color: #4ade80;
+}
+
+[data-theme="dark"] .krStaffPerformanceBadge.is-risk {
+  background: rgba(248, 113, 113, 0.12);
+  color: #f87171;
+}
+
+[data-theme="dark"] .krStaffPerformanceAlertCard.is-warning {
+  background: rgba(127, 29, 29, 0.35);
+  border-color: rgba(248, 113, 113, 0.16);
+}
+
+[data-theme="dark"] .krStaffPerformanceAlertCard.is-opportunity {
+  background: rgba(6, 78, 59, 0.35);
+  border-color: rgba(74, 222, 128, 0.16);
+}
+
+[data-theme="dark"] .krStaffPerformanceAlertCard.is-info {
+  background: rgba(30, 41, 59, 0.45);
+  border-color: rgba(96, 165, 250, 0.16);
+}
+
+[data-theme="dark"] .krStaffTrendMini__track {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .krStaffTrendMini__fill.is-previous {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+[data-theme="dark"] .krStaffPerformanceStateCard--error {
+  border-color: rgba(248, 113, 113, 0.18);
+}
+
+[data-theme="dark"] .krStaffHeatmap__legend {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .krStaffHeatmap__legendLabel,
+[data-theme="dark"] .krStaffHeatmap__hour {
+  color: rgba(226, 232, 240, 0.68);
+}
+
+[data-theme="dark"] .krStaffHeatmap__weekday {
+  color: #f8fafc;
+}
+
+[data-theme="dark"] .krStaffHeatmap__legendCell.is-empty,
+[data-theme="dark"] .krStaffHeatmap__cell.is-empty {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="dark"] .krStaffHeatmap__legendCell.is-level1,
+[data-theme="dark"] .krStaffHeatmap__cell.is-level1 {
+  background: rgba(96, 165, 250, 0.24);
+}
+
+[data-theme="dark"] .krStaffHeatmap__legendCell.is-level2,
+[data-theme="dark"] .krStaffHeatmap__cell.is-level2 {
+  background: rgba(96, 165, 250, 0.42);
+}
+
+[data-theme="dark"] .krStaffHeatmap__legendCell.is-level3,
+[data-theme="dark"] .krStaffHeatmap__cell.is-level3 {
+  background: rgba(59, 130, 246, 0.72);
+}
+
+[data-theme="dark"] .krStaffHeatmap__legendCell.is-level4,
+[data-theme="dark"] .krStaffHeatmap__cell.is-level4 {
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+}
+
+[data-theme="dark"] .krStaffHeatmap__cell {
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="dark"] .krStaffHeatmap__cell::after {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0)
+  );
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1400px) {
+  .krStaffPerformanceMetricGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .krStaffPerformancePanel--services,
+  .krStaffPerformancePanel--cancelled,
+  .krStaffPerformancePanel--evolution {
+    grid-column: span 6;
+  }
+
+  .krStaffPerformancePanel--insight {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 1280px) {
+  .krStaffPerformanceHero {
+    grid-template-columns: 1fr;
+  }
+
+  .krStaffPerformanceHero__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1200px) {
+  .krStaffPerformanceInsightsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .krStaffPerformanceCard {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 980px) {
+  .krStaffPerformanceDetailGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .krStaffPerformancePanel--services,
+  .krStaffPerformancePanel--cancelled,
+  .krStaffPerformancePanel--evolution,
+  .krStaffPerformancePanel--insight,
+  .krStaffPerformancePanel--metrics,
+  .krStaffPerformancePanel--heatmap {
+    grid-column: 1 / -1;
+  }
+
+  .krStaffPerformanceCompareControls {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 920px) {
+  .krStaffPerformanceOverviewGrid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .krStaffPerformanceCard {
+    grid-column: span 6;
+  }
+
+  .krStaffPerformanceCompareTable__header,
+  .krStaffPerformanceCompareTable__row {
+    grid-template-columns: minmax(120px, 1fr) minmax(120px, 1fr) minmax(120px, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .krStaffPerformanceInsightsGrid,
+  .krStaffPerformanceOverviewGrid,
+  .krStaffPerformanceHero__stats {
+    grid-template-columns: 1fr;
+  }
+
+  .krStaffPerformanceCard {
+    grid-column: auto;
+  }
+
+  .krStaffPerformanceCard__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .krStaffPerformanceMetricGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .krStaffPerformanceCompareTable__header,
+  .krStaffPerformanceCompareTable__row {
+    grid-template-columns: 1fr;
+  }
+
+  .krStaffPerformanceCompareTable__header > div:first-child {
+    display: none;
+  }
+
+  .krStaffPerformanceCompareTable__header > div:not(:first-child) {
+    text-align: left;
+    padding: 0 4px;
+  }
+
+  .krStaffPerformanceCard__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .krStaffPerformanceCard__badges {
+    justify-content: flex-start;
+  }
+
+  .krStaffPerformanceInsightMeta__item,
+  .krStaffPerformanceTopServiceItem {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .krStaffPerformanceInsightMeta__item strong {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .krStaffTrendMini__barGroup {
+    grid-template-columns: 1fr;
+  }
+
+  .krStaffHeatmap__legend {
+    width: 100%;
+    justify-content: space-between;
+    border-radius: 16px;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 520px) {
+  .krStaffPerformanceMetricGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .krStaffPerformancePanel,
+  .krStaffPerformanceCard,
+  .krStaffPerformanceInsightCard,
+  .krStaffPerformanceHero,
+  .krStaffPerformanceCompareBox {
+    border-radius: 22px;
+  }
+
+  .krStaffPerformanceHero__title {
+    font-size: 30px;
+  }
+}
